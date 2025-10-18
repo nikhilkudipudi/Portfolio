@@ -1,0 +1,42 @@
+[
+  {
+    "photo": "/light/assets/imgs/resume/java.jpeg",
+    "title": "Java"
+  },
+  {
+    "photo": "/light/assets/imgs/resume/js.jpg",
+    "title": "JavaScript"
+  },
+  {
+    "photo": "/light/assets/imgs/resume/react.jpeg",
+    "title": "ReactJS"
+  },
+  {
+    "photo": "/light/assets/imgs/resume/mongodb.png",
+    "title": "MongoDB"
+  },
+  {
+    "photo": "/light/assets/imgs/resume/springboot.png",
+    "title": "Spring Boot"
+  },
+  {
+    "photo": "/light/assets/imgs/resume/postgre.jpg",
+    "title": "PostgreSQL"
+  },
+   {
+    "photo": "/light/assets/imgs/resume/github.jpg",
+    "title": "Github"
+  }, 
+  {
+    "photo": "/light/assets/imgs/resume/git.jpg",
+    "title": "Git"
+  },
+  {
+    "photo": "/light/assets/imgs/resume/tailwindcss.jpg",
+    "title": "TailwindCSS"
+  },
+  {
+    "photo": "/light/assets/imgs/resume/nodejs.jpg",
+    "title": "NodeJS"
+  }
+]

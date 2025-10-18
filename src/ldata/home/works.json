@@ -1,0 +1,38 @@
+[
+  {
+    "photo": "/light/assets/imgs/works/1.jpg",
+    "title": "Expense Tracker - Frontend Project",
+    "link": "https://expense-tracker-vj.web.app/",
+    "description":"Sets, Limit Budgets and track Expenses",
+    "techstack":["Design","ReactJS","Local Storage"]
+  },
+  {
+    "photo": "/light/assets/imgs/works/2.jpg",
+    "title": "CareerNexus",
+    "link": "https://github.com/CareerNexus-Pragati-Engineering-College",
+    "description":"A Campus recruitment platform featuring dedicated dashboards for Students, TPO, and Recruiters.",
+    "techstack":["Java","Spring Boot","ReactJS","PostgreSQL","REST Apis"]
+  },
+  {
+    "photo": "/light/assets/imgs/works/3.jpg",
+    "title": "Gitaratha Tax(FreeLance)",
+    "description":"A website for a company called Gitaratha",
+    "link": null,
+    "techstack":["NodeJs","ReactJS","MongoDB"]
+  },
+  {
+    "photo": "/light/assets/imgs/works/2.jpg",
+    "title": "Luxury Modern Website",
+    "link": "/l-single-project"
+  },
+  {
+    "photo": "/light/assets/imgs/works/2.jpg",
+    "title": "Luxury Modern Website",
+    "link": "/l-single-project"
+  },
+  {
+    "photo": "/light/assets/imgs/works/4.jpg",
+    "title": "From our gallery",
+    "link": "/l-single-project"
+  }
+]
